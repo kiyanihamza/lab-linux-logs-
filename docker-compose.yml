@@ -5,6 +5,8 @@ services:
     tty: true
     stdin_open: true
     volumes:
-      - ./logs:/var/log/challenge_logs
+      - ./apache:/var/log/challenge_logs/apache
+      - ./nginx:/var/log/challenge_logs/nginx
+      
     working_dir: /var/log/challenge_logs
     command: /bin/bash
