@@ -1,0 +1,5 @@
+023/10/10 13:55:40 [error] 1234#0: *1 open() "/var/www/html/missing.html" failed (2: No s>
+2023/10/10 13:56:15 [crit] 1234#0: *2 connect() to unix:/var/run/php-fpm.sock failed (13: >
+2023/10/10 13:57:30 [error] 1234#0: *3 directory index of "/var/www/html/" is forbidden, c>
+
+
