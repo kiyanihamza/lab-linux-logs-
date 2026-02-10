@@ -1,0 +1,10 @@
+services:
+  lab-ubuntu:
+    image: ubuntu:22.04
+    container_name: lab-ubuntu
+    tty: true
+    stdin_open: true
+    volumes:
+      - ./logs:/var/log/challenge_logs
+    working_dir: /var/log/challenge_logs
+    command: /bin/bash
